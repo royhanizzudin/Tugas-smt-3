@@ -1,0 +1,30 @@
+HTTP
+@baseUrl = http://localhost:3000
+
+### 1. Ambil semua daftar inventaris
+GET {{baseUrl}}/api/inventaris
+Accept: application/json
+
+### 2. Ambil detail satu barang (ID 3)
+GET {{baseUrl}}/api/inventaris/3
+Accept: application/json
+
+### 3. Uji pencarian ID yang tidak ada
+GET {{baseUrl}}/api/inventaris/99
+Accept: application/json
+
+### 4. Tambah barang inventaris baru
+POST {{baseUrl}}/api/inventaris
+Content-Type: application/json
+
+{
+  "nama": "Router Cisco ISR 4321",
+  "kategori": "Router",
+  "jumlah": 3,
+  "kondisi": "Baik",
+  "lokasi": "Lab Jaringan"
+}
+
+### 5. Cek kembali daftar inventaris setelah penambahan
+GET {{baseUrl}}/api/inventaris
+Accept: application/json
