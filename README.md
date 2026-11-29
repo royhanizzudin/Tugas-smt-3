@@ -20,3 +20,12 @@ Tugas 5
 
 Tugas 6 
 -___.vue
+
+Tugas 7
+-Membuat aplikasi katalog dan keranjang belanja menggunakan Vue Router dan Pinia
+
+Tugas 8
+-
+
+Tugas 9
+-Membangun dan menguji REST API menggunakan Hono
